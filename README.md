@@ -6,4 +6,4 @@
 ### 🛠 Tech Experience
 * **Current Learning Focus:** Databases, Computer Networks, Software Engineering, etc.
 * **Previously Worked With:** `Java`, `C++`, `Python`, `SQL`
-* **Interests:** Cloud/DevOps, Machine Learning
+* **Interests:** Cloud/DevOps, MLOps, Deep Learning
